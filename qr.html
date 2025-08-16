@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>QR code generation</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-black min-h-screen flex flex-col items-center justify-center text-center text-white"
+  >
+    <h2>Scan this QR code</h2>
+   <div class="bg-white bg-opacity-30 p-20 rounded-xl"> 
+    
+    <div id="qrcode"></div>
+   </div>
+
+    <script>
+      var qrText = "Welcome to my first Qr code project sweetheart! ";
+      new QRCode(document.getElementById("qrcode"), {
+        text: qrText,
+        width: 300,
+        height: 300,
+      });
+    </script>
+
+  </body>
+</html>
